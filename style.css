@@ -1,0 +1,349 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+}
+
+#announcement {
+    padding: 9px 0;
+    background-color: #000;
+}
+
+#announcement p {
+    text-align: center;
+    color: white;
+    font-weight: 400;
+    font-size: 12px;
+    font-family: 'Satoshi', sans-serif;
+}
+
+#announcement p span {
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+#header {
+    height: 64px;
+    padding: 0 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#header>div:nth-child(1) {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+#header>div:nth-child(2) {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#hero {
+    background-color: #F2F0F1;
+    overflow: hidden;
+}
+
+#hero .heading {
+    text-transform: uppercase;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 36px;
+    line-height: 34px;
+}
+
+#hero .sub_heading {
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #00000099;
+    margin: 10px 0 20px 0;
+}
+
+#hero>div:nth-child(1) {
+    padding: 38px 16px 24px 16px;
+}
+
+#hero button {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    width: 100%;
+    border-radius: 62px;
+    padding: 16px 54px;
+    border: none;
+    text-transform: capitalize;
+}
+
+#hero>div:nth-child(2) {
+    max-width: 278px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+#hero .count_card {
+    font-family: 'Satoshi', sans-serif;
+    display: flex;
+    flex-direction: column;
+    padding: 3px 0;
+    text-transform: capitalize;
+}
+
+#hero .count_card span:nth-child(1) {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 1;
+}
+
+#hero .count_card span:nth-child(2) {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 22px;
+    color: #00000099;
+}
+
+#hero .count_card_divider {
+    width: 1px;
+    background-color: #0000001A;
+}
+
+#hero>div:nth-child(3) {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+#hero>div:nth-child(4) {
+    position: relative;
+    height: 448px;
+}
+
+#hero .hero_image_container {
+    width: 100%;
+    height: 448px;
+    overflow: hidden;
+    position: absolute;
+}
+
+#hero .hero_image_container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 10px;
+    transform: scale(1.2);
+}
+
+#hero .star {
+    position: absolute;
+}
+
+#hero .star.one {
+    width: 44px;
+    height: 44px;
+    left: 27px;
+    top: 137px;
+}
+
+#hero .star.two {
+    width: 76px;
+    height: 76px;
+    right: 16px;
+    left: auto;
+    top: 40px;
+}
+
+#brands {
+    background-color: #000;
+    padding: 18px 20px 22px;
+}
+
+#brands .brands_row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#brands .brands_row:nth-child(1) {
+    justify-content: space-around;
+    margin-bottom: 8px;
+}
+
+#brands .brand_logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 32px;
+}
+
+#brands .brand_logo img {
+    height: 20px;
+    width: auto;
+    max-width: 80px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+#brands .brands_row:nth-child(2) {
+    gap: 36px;
+}
+
+#new_arrivals {
+    padding: 46px 16px 24px;
+}
+
+#new_arrivals .section_title {
+    font-family: "Archivo Black", sans-serif;
+    font-size: 32px;
+    text-transform: uppercase;
+    text-align: center;
+    color: #000;
+    margin-bottom: 32px;
+}
+
+#new_arrivals .products_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+#new_arrivals .product_card {
+    background-color: #fff;
+    overflow: hidden;
+}
+
+#new_arrivals .product_card .product_image_wrap {
+    background-color: #f0efef;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    border-radius: 16px;
+}
+
+#new_arrivals .product_card .product_image_wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+#new_arrivals .product_card .product_info {
+    padding: 10px 10px 14px;
+}
+
+#new_arrivals .product_card .product_name {
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    color: #000;
+    line-height: 1.3;
+    margin-bottom: 5px;
+}
+
+#new_arrivals .product_card .rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 6px;
+}
+
+#new_arrivals .product_card .stars {
+    display: flex;
+    gap: 1px;
+}
+
+#new_arrivals .product_card .star {
+    font-size: 13px;
+    color: #e0e0e0;
+}
+
+#new_arrivals .product_card .star.filled {
+    color: #f5a623;
+}
+
+#new_arrivals .product_card .star.half {
+    position: relative;
+    color: #e0e0e0;
+}
+
+#new_arrivals .product_card .star.half::before {
+    content: '★';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 50%;
+    overflow: hidden;
+    color: #f5a623;
+}
+
+#new_arrivals .product_card .rating_score {
+    font-family: 'Satoshi', sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    color: #00000099;
+}
+
+#new_arrivals .product_card .pricing {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+#new_arrivals .product_card .price_current {
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    color: #000;
+}
+
+#new_arrivals .product_card .price_original {
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    color: #00000066;
+    text-decoration: line-through;
+}
+
+#new_arrivals .product_card .discount_badge {
+    background-color: #FFEDEC;
+    color: #FF3B30;
+    font-family: 'Satoshi', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    padding: 2px 6px;
+    border-radius: 20px;
+}
+
+#new_arrivals .view_all_btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: 1.5px solid #0000001A;
+    border-radius: 62px;
+    background: transparent;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: #000;
+    text-align: center;
+    cursor: pointer;
+    text-transform: capitalize;
+}
